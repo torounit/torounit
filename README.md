@@ -1,3 +1,8 @@
-### Hi there 👋
+# Toro_Unit / Hiroshi Urabe
 
-![Toro_Unit's GitHub stats](https://github-readme-stats.vercel.app/api?username=torounit&count_private=true)
+Freelance web developer in Japan. WordPress plugins, themes, and open source.
+
+
+## Stack
+
+PHP / TypeScript / WordPress / Laravel / Hono / Next.js / Astro / Cloudflare Workers
